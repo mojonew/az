@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Smart Saat</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f5f2;color:#171717}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:800;letter-spacing:2px}
+header a{color:#222;text-decoration:none;font-size:14px}
+.hero{min-height:80vh;padding:65px 8%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+.tag{color:#777;font-size:12px;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.05;margin:25px 0;font-weight:800}
+.description{font-size:17px;color:#666;line-height:1.8;max-width:470px}
+.price{font-size:32px;font-weight:800;margin:30px 0}
+.price del{font-size:18px;color:#999;font-weight:400;margin-left:12px}
+.button{display:inline-block;padding:19px 35px;background:#171717;color:white;text-decoration:none;font-weight:bold;letter-spacing:1px;transition:.3s}
+.button:hover{background:#555}
+.product{display:flex;justify-content:center;align-items:center;min-height:450px;background:#e9e9e4;border-radius:4px}
+.watch{width:220px;height:290px;border-radius:65px;background:linear-gradient(145deg,#333,#080808);box-shadow:20px 25px 55px #0004;display:flex;justify-content:center;align-items:center;position:relative}
+.watch:before{content:"";position:absolute;width:175px;height:175px;border-radius:50%;background:radial-gradient(circle,#333,#080808);border:5px solid #777}
+.watch:after{content:"10:09";position:absolute;color:white;font-size:37px;font-weight:300}
+.features{padding:70px 8%;background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.features h3{margin-bottom:12px;font-size:18px}
+.features p{color:#777;font-size:14px;line-height:1.6}
+footer{text-align:center;padding:30px;color:#888;font-size:12px}
+@media(max-width:700px){
+.hero{grid-template-columns:1fr;padding-top:40px}
+.product{min-height:350px}
+.features{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">NOVA</div>
+<a href="#order">Sifariş</a>
+</header>
+
+<section class="hero">
+<div>
+<div class="tag">Yeni nəsil texnologiya</div>
+<h1>Həyatınızı daha ağıllı yaşayın.</h1>
+<p class="description">
+NOVA Smart Watch — müasir dizayn, rahat istifadə və gündəlik həyatınız üçün ağıllı funksiyalar bir arada.
+</p>
+<div class="price">89 AZN <del>129 AZN</del></div>
+<a class="button" href="#order">İNDİ SİFARİŞ ET</a>
+</div>
+
+<div class="product">
+<div class="watch"></div>
+</div>
+</section>
+
+<section class="features">
+<div>
+<h3>Şık dizayn</h3>
+<p>Hər üsluba uyğun müasir və zərif görünüş.</p>
+</div>
+<div>
+<h3>Rahat istifadə</h3>
+<p>Gündəlik həyatınız üçün sadə və rahat idarəetmə.</p>
+</div>
+<div>
+<h3>Ağıllı funksiyalar</h3>
+<p>Gündəlik fəaliyyətlərinizi izləmək üçün praktik imkanlar.</p>
+</div>
+</section>
+
+<section id="order" style="padding:80px 20px;text-align:center">
+<h2 style="font-size:35px;margin-bottom:20px">NOVA ilə tanış olun</h2>
+<p style="color:#777;margin-bottom:30px">Yeni təcrübəyə indi başlayın.</p>
+<a class="button" href="https://example.com">SİFARİŞ ET</a>
+</section>
+
+<footer>NOVA</footer>
+
+</body>
+</html>
